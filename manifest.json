@@ -1,0 +1,17 @@
+{
+  "manifest_version": 2,
+  "name": "文本框转换 · FreeText Bridge",
+  "version": "1.0.0",
+  "description": "Turn PDF text boxes into editable Zotero annotations in a separate copy.",
+  "author": "Ruby11466",
+  "homepage_url": "https://github.com/Ruby11466/zotero-freetext-bridge",
+  "icons": { "48": "icon.svg", "96": "icon.svg" },
+  "applications": {
+    "zotero": {
+      "id": "freetext-bridge@ruby11466.github.io",
+      "update_url": "https://github.com/Ruby11466/zotero-freetext-bridge/releases/latest/download/update.json",
+      "strict_min_version": "11.0",
+      "strict_max_version": "11.*"
+    }
+  }
+}
