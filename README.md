@@ -60,6 +60,8 @@ Zotero stores the editable text in its database. To share a PDF with the new not
 
 Run `python build.py` with Python 3.9+ to create the XPI and update manifest in `dist/`. Run `node --test tests/bridge.test.js` with Node.js 20+ for the PDF tests. The build uses a pinned copy of [pdf-lib 1.17.1](https://github.com/Hopding/pdf-lib/tree/v1.17.1). See [third-party notices](vendor/NOTICES.txt).
 
+使用 Python 3.9 或更高版本运行 `python build.py`，即可在 `dist/` 目录下生成 XPI 安装包和更新清单。使用 Node.js 20 或更高版本运行 `node --test tests/bridge.test.js`，可测试 PDF 文本框的转换功能。构建时使用的 PDF 处理库固定为 [pdf-lib 1.17.1](https://github.com/Hopding/pdf-lib/tree/v1.17.1)。相关许可信息见[第三方声明](vendor/NOTICES.txt)。
+
 <details>
 <summary>Acknowledgments · 致谢</summary>
 
