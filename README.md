@@ -6,14 +6,14 @@ Turn PDF text boxes into editable Zotero annotations. Choose a **new copy** or *
 
 **[Download · 下载安装包](https://github.com/Ruby11466/zotero-freetext-bridge/releases/download/v1.1.0/zotero-freetext-bridge-1.1.0.xpi)**　·　[English](#english)　·　[中文说明](#中文说明)　·　[Issues · 反馈](https://github.com/Ruby11466/zotero-freetext-bridge/issues)
 
-![Right-click the annotated PDF, choose a copy or the original, then drag a note. 右键选择转换外部文本框，选择保存方式，再拖动文字。](docs/usage.svg)
+![Right-click the annotated PDF, choose a copy or the original, then drag a note. 右键选择转换外部文本框，选择保存方式，再拖动文字。](https://raw.githubusercontent.com/Ruby11466/zotero-freetext-bridge/v1.1.0/docs/usage.svg)
 
 ## English
 
 ### Install and use
 
 1. Download the `.xpi` from the [latest release](https://github.com/Ruby11466/zotero-freetext-bridge/releases/latest). Leave it zipped. In Zotero 11 for desktop, open **Tools → Plugins**, click the gear and choose **Install Plugin From File…**.
-2. Open the **annotated PDF**. Right-click a blank area of the page and choose **Convert external text boxes…**.
+2. Open the **annotated PDF**. If a paper has several attachments, open the one containing the text boxes. Right-click a blank area of the page and choose **Convert external text boxes…**.
 3. Review the number of eligible and skipped boxes. Choose one of the options below. Cancel at either prompt to leave the library unchanged.
 4. Drag a box to move it. Click the text to edit. If a caret is visible, press **Esc** before dragging. To remove a box, use the annotation’s context menu.
 
@@ -41,7 +41,7 @@ Conversion runs locally. The plugin sends no documents to a server. Zotero’s s
 ### 安装与使用
 
 1. 在[最新版本](https://github.com/Ruby11466/zotero-freetext-bridge/releases/latest)下载 `.xpi` 文件，无需解压。打开 Zotero 11 桌面版，进入 **工具 → 插件**，点齿轮，再选 **Install Plugin From File…**，选中安装包。
-2. 打开**带批注的 PDF 附件**。在页面空白处右键，选择 **转换外部文本框…**。
+2. 打开**带批注的 PDF 附件**。如果一篇论文同时有原文和批注版，先展开条目，双击带文本框的那个附件。在页面空白处右键，选择 **转换外部文本框…**。
 3. 核对可转换和跳过的数量，按下表选择保存方式。在任一确认窗口点取消都不会改动文件或批注。
 4. 按住文字拖动就能换位置。单击文字可以编辑。若框内已有输入光标，先按 **Esc** 退出编辑再拖动。要删除整个文本框，可从批注的右键菜单里选择删除。
 
