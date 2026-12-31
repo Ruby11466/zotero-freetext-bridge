@@ -1,12 +1,12 @@
 # FreeText Bridge · 文本框转换
 
-Turn PDF text boxes into editable Zotero annotations in a separate copy. Drag a margin note to a new spot, change its text or delete it, all in Zotero 11.
+Turn PDF text boxes into editable Zotero annotations. Choose a **new copy** or **modify the current PDF**. Drag, edit or delete margin notes in Zotero 11.
 
-把 PDF 里的外部文本框转成 Zotero 原生文字批注。在副本中，页边笔记可以直接拖动、改字或删除，原件保留。
+把 PDF 里的外部文本框转成 Zotero 原生文字批注，方便拖动、改字或删除。每次转换都可以选择**生成副本**或**直接修改原文件**。
 
-**[Download · 下载安装包](https://github.com/Ruby11466/zotero-freetext-bridge/releases/download/v1.0.0/zotero-freetext-bridge-1.0.0.xpi)**　·　[English](#english)　·　[中文说明](#中文说明)　·　[Issues · 反馈](https://github.com/Ruby11466/zotero-freetext-bridge/issues)
+**[Download · 下载安装包](https://github.com/Ruby11466/zotero-freetext-bridge/releases/download/v1.1.0/zotero-freetext-bridge-1.1.0.xpi)**　·　[English](#english)　·　[中文说明](#中文说明)　·　[Issues · 反馈](https://github.com/Ruby11466/zotero-freetext-bridge/issues)
 
-![Right-click the annotated PDF, confirm the number of boxes, then move a note in the copy. 右键选择转换外部文本框，确认数量，在副本里拖动文字。](docs/usage.svg)
+![Right-click the annotated PDF, choose a copy or the original, then drag a note. 右键选择转换外部文本框，选择保存方式，再拖动文字。](docs/usage.svg)
 
 ## English
 
@@ -14,10 +14,15 @@ Turn PDF text boxes into editable Zotero annotations in a separate copy. Drag a 
 
 1. Download the `.xpi` from the [latest release](https://github.com/Ruby11466/zotero-freetext-bridge/releases/latest). Leave it zipped. In Zotero 11 for desktop, open **Tools → Plugins**, click the gear and choose **Install Plugin From File…**.
 2. Open the **annotated PDF**. Right-click a blank area of the page and choose **Convert external text boxes…**.
-3. Review the number of eligible and skipped boxes. Select **OK** to open a new attachment with **(editable text boxes)** in its title. Cancel leaves the library unchanged.
-4. In the new tab, press and drag a box to move it. Click the text to edit. If a caret is already visible, press **Esc** before dragging. To remove a box, use the annotation’s context menu.
+3. Review the number of eligible and skipped boxes. Choose one of the options below. Cancel at either prompt to leave the library unchanged.
+4. Drag a box to move it. Click the text to edit. If a caret is visible, press **Esc** before dragging. To remove a box, use the annotation’s context menu.
 
-The copy appears under the same paper. A standalone PDF gets a standalone copy in the same collections. Existing Zotero annotations are copied with new IDs. Embedded highlights and underlines stay in the PDF. Repeating the command on the original creates another copy.
+| Option | What happens |
+| --- | --- |
+| **Create copy** (default) | Keeps the original. Opens a new attachment with **(editable text boxes)** in its title under the same paper or in the same collections. Existing Zotero annotations are copied with new IDs. |
+| **Modify original** → **Modify PDF** | Updates only the open PDF and refreshes its tab. The attachment, path, Zotero links and existing annotation IDs stay the same. No extra PDF or backup is kept. For a linked PDF, check the path before confirming. |
+
+Both options keep embedded highlights and underlines. To preserve an untouched PDF for other viewers, choose **Create copy**.
 
 ### Which boxes work?
 
@@ -27,9 +32,9 @@ Locked, hidden, rotated or empty boxes, callouts, reply threads and boxes marked
 
 ### Storage and sharing
 
-Conversion runs locally. The plugin sends no documents to a server. Zotero’s sync and group sharing settings apply to the new attachment and its annotations. Each copy uses additional storage.
+Conversion runs locally. The plugin sends no documents to a server. Zotero’s sync and group sharing settings apply to both options. Let sync finish and close other PDF editors before modifying a file.
 
-Zotero stores the editable text in its database. To share a PDF with the new notes visible, export the annotated PDF from Zotero. Simply copying the stored file can leave out the notes. Conversion does not securely erase the old text from the PDF.
+**The converted text moves from the PDF to Zotero’s database.** If you modify the original, opening that file in a different PDF viewer will no longer show those boxes. To share them, export the PDF with annotations from Zotero. Conversion does not securely erase the old text from the PDF.
 
 ## 中文说明
 
@@ -37,10 +42,15 @@ Zotero stores the editable text in its database. To share a PDF with the new not
 
 1. 在[最新版本](https://github.com/Ruby11466/zotero-freetext-bridge/releases/latest)下载 `.xpi` 文件，无需解压。打开 Zotero 11 桌面版，进入 **工具 → 插件**，点齿轮，再选 **Install Plugin From File…**，选中安装包。
 2. 打开**带批注的 PDF 附件**。在页面空白处右键，选择 **转换外部文本框…**。
-3. 核对可转换和跳过的数量。点 **OK** 后，会自动打开名称带 **（可编辑文本框）** 的新附件。点取消不会生成副本。
-4. 在新标签页里，按住文字直接拖动就能换位置。单击文字可以编辑。若框内已有输入光标，先按 **Esc** 退出编辑再拖动。要删除整个文本框，可从批注的右键菜单里选择删除。
+3. 核对可转换和跳过的数量，按下表选择保存方式。在任一确认窗口点取消都不会改动文件或批注。
+4. 按住文字拖动就能换位置。单击文字可以编辑。若框内已有输入光标，先按 **Esc** 退出编辑再拖动。要删除整个文本框，可从批注的右键菜单里选择删除。
 
-副本与原附件放在同一篇论文下。独立 PDF 的副本仍放在原来的分类中。已有的 Zotero 批注会复制到新附件，原 PDF 内嵌的高亮、下划线仍保留。每次对原件确认转换都会生成新的副本。
+| 选项 | 转换结果 |
+| --- | --- |
+| **生成副本**（默认） | 保留原文件，在同一篇论文下新建并打开名称带 **（可编辑文本框）** 的附件。独立 PDF 的副本保留原分类。已有的 Zotero 批注会复制过去，使用新编号。 |
+| **直接修改原文件** → **确认修改** | 只修改当前打开的 PDF，转换后原标签页自动刷新。附件、文件路径、Zotero 链接和已有批注的编号都不变，不另存 PDF 或备份。若用的是链接文件，确认前请核对文件路径。 |
+
+两种方式都会保留 PDF 内嵌的高亮和下划线。如果还要在其他阅读器里看原来的文本框，建议选**生成副本**。
 
 ### 哪些文字能转换？
 
@@ -50,17 +60,17 @@ Zotero stores the editable text in its database. To share a PDF with the new not
 
 ### 保存与分享
 
-转换在本机完成，插件不会上传论文。副本会占用额外存储空间，并遵循所在文献库的同步和群组共享设置。
+转换在本机完成，插件不会上传论文。两种方式都遵循所在文献库的同步和群组共享设置。直接修改前，请先等待同步完成，并关闭其他正在编辑这份 PDF 的软件。
 
-可编辑文字保存在 Zotero 数据库里。要把带新批注的 PDF 发给别人，请从 Zotero 导出带批注的 PDF。直接复制存储目录里的文件可能看不到新批注。转换后文件内部仍可能留有原文字数据，请勿用此功能遮盖敏感信息。
+**转换后的文字会从 PDF 移到 Zotero 批注库里。** 如果选择直接修改原文件，用其他阅读器打开这份文件将看不到这些文本框。要发给别人，请从 Zotero 导出带批注的 PDF。转换后文件内部仍可能留有原文字数据，请勿用此功能遮盖敏感信息。
 
 这个插件的灵感来自把小绿鲸里的页边笔记带到 Zotero 继续编辑的需求。
 
 ## Build · 构建
 
-Run `python build.py` with Python 3.9+ to create the XPI and update manifest in `dist/`. Run `node --test tests/bridge.test.js` with Node.js 20+ for the PDF tests. The build uses a pinned copy of [pdf-lib 1.17.1](https://github.com/Hopding/pdf-lib/tree/v1.17.1). See [third-party notices](vendor/NOTICES.txt).
+Run `python build.py` with Python 3.9+ to create the XPI and update manifest in `dist/`. Run `node --test tests/bridge.test.js tests/plugin.test.js` with Node.js 20+ to test conversion and file handling. The build uses a pinned copy of [pdf-lib 1.17.1](https://github.com/Hopding/pdf-lib/tree/v1.17.1). See [third-party notices](vendor/NOTICES.txt).
 
-使用 Python 3.9 或更高版本运行 `python build.py`，即可在 `dist/` 目录下生成 XPI 安装包和更新清单。使用 Node.js 20 或更高版本运行 `node --test tests/bridge.test.js`，可测试 PDF 文本框的转换功能。构建时使用的 PDF 处理库固定为 [pdf-lib 1.17.1](https://github.com/Hopding/pdf-lib/tree/v1.17.1)。相关许可信息见[第三方声明](vendor/NOTICES.txt)。
+使用 Python 3.9 或更高版本运行 `python build.py`，即可在 `dist/` 目录下生成 XPI 安装包和更新清单。使用 Node.js 20 或更高版本运行 `node --test tests/bridge.test.js tests/plugin.test.js`，可测试文本框转换和文件保存功能。构建时使用的 PDF 处理库固定为 [pdf-lib 1.17.1](https://github.com/Hopding/pdf-lib/tree/v1.17.1)。相关许可信息见[第三方声明](vendor/NOTICES.txt)。
 
 <details>
 <summary>Acknowledgments · 致谢</summary>

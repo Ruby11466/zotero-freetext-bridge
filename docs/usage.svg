@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 444" width="1200" height="444" role="img" aria-labelledby="title desc">
   <title id="title">FreeText Bridge · 从外部文本框到可编辑批注</title>
-  <desc id="desc">Right-click a blank area of the annotated PDF, review the count and drag the note in the new copy. 原来的 PDF 保持不变。</desc>
+  <desc id="desc">Right-click an annotated PDF, choose a copy or the original, then drag a note. 在带批注的 PDF 里右键，选择生成副本或直接修改原文件，然后拖动文字。</desc>
   <defs>
     <g id="page">
       <rect width="332" height="234" rx="8" fill="#fff" stroke="#d1dedc"/>
@@ -18,13 +18,13 @@
   <g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#163c40">
     <g font-weight="700" font-size="25">
       <text x="42" y="60">1　Right-click the PDF</text>
-      <text x="434" y="60">2　Confirm the copy</text>
+      <text x="434" y="60">2　Choose where to save</text>
       <text x="826" y="60">3　Drag to move</text>
     </g>
     <g font-size="19" fill="#34716b">
       <text x="42" y="94">右键点击批注版的空白处</text>
-      <text x="434" y="94">核对数量，确认创建副本</text>
-      <text x="826" y="94">在副本里按住文字拖动</text>
+      <text x="434" y="94">选择生成副本或直接修改原文件</text>
+      <text x="826" y="94">按住文字拖动，单击编辑</text>
     </g>
     <g transform="translate(42 119)">
       <use xlink:href="#page"/>
@@ -38,19 +38,18 @@
     <g transform="translate(434 119)">
       <rect width="332" height="234" rx="8" fill="#dcebe6"/>
       <rect x="19" y="18" width="294" height="198" rx="11" fill="white" stroke="#bdd2cc"/>
-      <text x="40" y="54" font-size="19" font-weight="700">FreeText Bridge</text>
-      <text x="40" y="93" font-size="20" font-weight="600">3 个可转换，跳过 0 个</text>
-      <text x="40" y="121" font-size="17" fill="#43645e">3 text boxes · 0 skipped</text>
-      <g font-size="17" text-anchor="middle">
-        <rect x="84" y="153" width="94" height="40" rx="7" fill="#eef4f3"/>
-        <text x="131" y="179">Cancel</text>
-        <rect x="191" y="153" width="96" height="40" rx="7" fill="#127860"/>
-        <text x="239" y="179" fill="#fff" font-weight="600">OK</text>
+      <text x="40" y="52" font-size="19" font-weight="700">FreeText Bridge</text>
+      <text x="40" y="79" font-size="17" fill="#43645e">3 text boxes · 0 skipped</text>
+      <g font-size="16" text-anchor="middle" font-weight="600">
+        <rect x="35" y="95" width="262" height="44" rx="7" fill="#127860"/>
+        <text x="166" y="123" fill="#fff">生成副本 · Create copy</text>
+        <rect x="35" y="151" width="262" height="44" rx="7" fill="#eef4f3" stroke="#85b4aa"/>
+        <text x="166" y="179">直接修改原文件 · Modify original</text>
       </g>
     </g>
     <g transform="translate(826 119)">
       <use xlink:href="#page"/>
-      <text x="73" y="22" font-size="16">Editable copy</text>
+      <text x="73" y="22" font-size="16">Editable notes</text>
       <rect x="11" y="71" width="83" height="53" rx="2" fill="none" stroke="#97afab" stroke-width="2" stroke-dasharray="5 5"/>
       <path d="M50 107v41m-7-7 7 7 7-7" stroke="#137966" fill="none" stroke-width="3" stroke-linecap="round"/>
       <rect x="11" y="158" width="83" height="55" fill="#e6f8ef" stroke="#137966" stroke-width="2"/>
@@ -59,7 +58,6 @@
       <use xlink:href="#mark" x="11" y="213"/><use xlink:href="#mark" x="94" y="213"/>
       <use xlink:href="#pointer" x="91" y="178"/>
     </g>
-    <path d="M400 393l8 8 16-17" stroke="#127860" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <text x="438" y="402" font-size="19" font-weight="600">Original PDF preserved　·　原文件保留</text>
+    <text x="600" y="402" text-anchor="middle" font-size="19" font-weight="600">Modify original → Modify PDF　·　直接修改原文件 → 确认修改，不增加附件</text>
   </g>
 </svg>
